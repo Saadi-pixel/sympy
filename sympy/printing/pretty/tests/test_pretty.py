@@ -8120,3 +8120,4 @@ def test_issue_2747():
 """
     assert pretty(expr) == ascii_str
     assert upretty(expr) == ucode_str
+    assert pretty(p) == repr(p)
