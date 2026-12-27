@@ -374,3 +374,5 @@ def test_latex_cases_environment_error():
     latex_string = r"\begin{cases} x=1 \\ y=2 \end{cases}"
     with raises(LaTeXParsingError, match="The 'cases' environment is not currently supported"):
         parse_latex(latex_string)
+assert latex(p) == latex(repr(p))        
+        
